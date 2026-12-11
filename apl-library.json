@@ -1,0 +1,20 @@
+{
+  "name": "neo4j_driver",
+  "package": "neo4j-driver",
+  "version": "1.0.0",
+  "title": "مكتبة neo4j_driver للغة APL",
+  "description": "مكتبة neo4j للغة APL. كلمات عربية للغة APL تلف حزمة neo4j.",
+  "entry": "neo4j_driver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "neo4j-driver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "neo4j_driver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-neo4j_driver"
+}
