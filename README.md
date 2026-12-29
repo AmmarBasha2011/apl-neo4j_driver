@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة neo4j_driver للغة APL
 
 مكتبة neo4j للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `neo4j`.
